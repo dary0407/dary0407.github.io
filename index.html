@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pavăl Daria-Andreea — Portfolio</title>
+  <meta name="description" content="Minimal portfolio for a student / junior developer: projects, skills, and contact." />
+  <meta name="color-scheme" content="light dark">
+  <style>
+    :root{
+      --bg:#ffffff; --fg:#111111; --muted:#6b7280; --card:#f6f7f9; --accent:#111111; --ring:#e5e7eb;
+    }
+    @media (prefers-color-scheme: dark){
+      :root{ --bg:#0b0c0f; --fg:#f5f5f5; --muted:#9ca3af; --card:#13151a; --accent:#f5f5f5; --ring:#1f232b; }
+    }
+    html,body{height:100%;}
+    body{margin:0; font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Inter,Arial,sans-serif; background:var(--bg); color:var(--fg);}
+    .container{max-width:980px; margin:0 auto; padding:28px 20px 80px;}
+    header{display:flex; align-items:center; justify-content:space-between; gap:24px; padding:12px 0 28px; border-bottom:1px solid var(--ring);} 
+    .id{display:flex; gap:16px; align-items:center;}
+    .avatar{width:56px; height:56px; border-radius:50%; background:var(--card); display:grid; place-items:center; font-weight:700;}
+    h1{font-size:1.35rem; margin:0 0 2px 0;}
+    .subtitle{color:var(--muted); margin:0; font-size:.98rem}
+    nav a{color:var(--muted); text-decoration:none; margin-left:16px;}
+    nav a:hover, nav a:focus{color:var(--fg); outline:none}
+
+    .hero{display:grid; grid-template-columns:1.2fr .8fr; gap:28px; padding:32px 0;}
+    .hero h2{font-size:2rem; line-height:1.2; margin:0 0 8px}
+    .hero p{margin:0; color:var(--muted)}
+    .cta{display:flex; gap:12px; margin-top:18px}
+    .btn{appearance:none; border:1px solid var(--fg); background:transparent; color:var(--fg); padding:9px 14px; border-radius:999px; text-decoration:none; font-weight:600}
+    .btn:hover,.btn:focus{background:var(--fg); color:var(--bg);}
+    .ghost{border-color:var(--muted); color:var(--muted)}
+
+    section{padding:28px 0;}
+    .section-title{font-size:1.1rem; font-weight:700; margin:0 0 16px}
+
+    .grid{display:grid; gap:16px; grid-template-columns:repeat(2,minmax(0,1fr));}
+    @media (max-width:900px){ .hero{grid-template-columns:1fr;} .grid{grid-template-columns:1fr;} }
+
+    .card{background:var(--card); border:1px solid var(--ring); border-radius:14px; padding:16px; display:flex; flex-direction:column; gap:10px}
+    .thumb img{width:100%; height:auto; border-radius:10px;}
+    .card h3{margin:0; font-size:1rem}
+    .tags{display:flex; flex-wrap:wrap; gap:6px}
+    .tag{font-size:.78rem; color:var(--muted); border:1px solid var(--ring); padding:2px 8px; border-radius:999px}
+    .links{margin-top:4px; display:flex; gap:10px}
+    .links a{font-size:.9rem; text-decoration:none; color:var(--fg)}
+    .links a:hover{text-decoration:underline}
+
+    .list{display:grid; gap:10px}
+    .row{display:flex; justify-content:space-between; gap:10px; border-bottom:1px dashed var(--ring); padding:10px 0}
+    .row strong{font-weight:600}
+
+    footer{margin-top:40px; padding-top:20px; border-top:1px solid var(--ring); color:var(--muted); font-size:.92rem}
+    .small{font-size:.92rem; color:var(--muted)}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="id" aria-label="Identity">
+        <div class="avatar" aria-hidden="true">PD</div>
+        <div>
+          <h1>Pavăl Daria-Andreea</h1>
+        </div>
+      </div>
+      <nav aria-label="Primary">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero" id="about">
+      <div>
+        <h2>Building clean, usable software — with a soft spot for 2D games. </h2>
+        <p>Computer Engineering student at TUIASI focused on Java, C/C++, and Python. I enjoy turning ideas into minimal, robust code and learning by shipping small projects.</p>
+        <div class="cta">
+          <a class="btn" href="#projects">View projects</a>
+          <a class="btn ghost" href="assets/Daria-Andreea-Pavăl-CV-Resume.pdf" target="_blank" rel="noopener">Download CV</a>
+        </div>
+        <p class="small" style="margin-top:10px">English — C2 (EF SET, equivalent to Cambridge C2 Proficiency / IELTS 8.5+) • Romanian — Native</p>
+      </div>
+      <div class="card" role="img" aria-label="Portfolio cover">
+        <div class="thumb"><img src="assets/code.png" alt="Code banner"></div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2 class="section-title">Contact</h2>
+      <p class="small">Feel free to reach out for internships or collaborations.</p>
+      <div class="list">
+        <div class="row"><strong>Email</strong><span><a href="mailto:paval.dariaandreea@gmail.com">paval.dariaandreea@gmail.com</a></span></div>
+        <div class="row"><strong>GitHub</strong><span><a href="https://github.com/dary0407" target="_blank" rel="noopener">github.com/dary0407</a></span></div>
+        <div class="row"><strong>LinkedIn</strong><span><a href="https://www.linkedin.com/in/daria-andreea-paval-5b8188388/" target="_blank" rel="noopener">www.linkedin.com/in/daria-andreea-paval-5b8188388/</a></span></div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2 class="section-title">Projects</h2>
+      <div class="grid">
+        <article class="card">
+          <div class="thumb"><img src="assets/joc2.png" alt="Java 2D Game"></div>
+          <h3>Legenda Cristalului — 2D Java Game</h3>
+          <p class="small">2D adventure game built with a custom tile-based engine using Java, IntelliJ IDEA, Tiled, and Piskel. Includes sprite animations, collisions, and layered maps.</p>
+          <div class="tags">
+            <span class="tag">Java</span><span class="tag">Tiled</span><span class="tag">Piskel</span>
+          </div>
+          <div class="links">
+            <a href="https://github.com/dary0407" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="assets/site.png" alt="Weather App"></div>
+          <h3>Weather App — Web Project</h3>
+          <p class="small">Responsive website that shows real-time weather (temperature, humidity, wind) using the OpenWeather API. Deployed on Netlify.</p>
+          <div class="tags">
+            <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
+          </div>
+          <div class="links">
+            <a href="#" target="_blank" rel="noopener">Live</a>
+            <a href="https://github.com/dary0407" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2 class="section-title">Skills</h2>
+      <div class="list" role="list">
+        <div class="row" role="listitem"><strong>Languages</strong><span>Java, C, C++, Python, Kotlin, SQL</span></div>
+        <div class="row" role="listitem"><strong>Tools</strong><span>Git, Linux, IntelliJ, VS Code, Tiled, Piskel</span></div>
+        <div class="row" role="listitem"><strong>Concepts</strong><span>OOP, Design Patterns, Concurrency, Data Structures, OS</span></div>
+        <div class="row" role="listitem"><strong>Languages (human)</strong><span>English — C2 (EF SET, equivalent to Cambridge C2 Proficiency / IELTS 8.5+), Romanian — Native</span></div>
+      </div>
+    </section>
+
+    <footer>
+      <div>© <span id="y"></span> Pavăl Daria-Andreea. Built with plain HTML/CSS. Minimal and fast.</div>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+    const name = document.querySelector('h1')?.textContent?.trim() || '';
+    const initials = name.split(/\s+/).map(w=>w[0]?.toUpperCase()).slice(0,2).join('');
+    if(initials) document.querySelector('.avatar').textContent = initials;
+  </script>
+</body>
+</html>
